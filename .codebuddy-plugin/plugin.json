@@ -10,6 +10,7 @@
   ],
   "skills": [
     "./skills/soia-cwork-feishu-cli",
+    "./skills/soia-cwork-imap-mail",
     "./skills/soia-cwork-processon-diagrams",
     "./skills/soia-media-compose-article-draft",
     "./skills/soia-media-generate-article-image",

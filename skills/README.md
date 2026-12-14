@@ -2,7 +2,7 @@
 
 > Generated from `skills/*/SKILL.md` and optional `agents/openai.yaml`.
 > Do not edit by hand. Run `python3 scripts/generate_skill_catalog.py`.
-> Discoverable by `npx skills add soia-team/soia-open-cwork-office-skills -l`: 7 skills.
+> Discoverable by `npx skills add soia-team/soia-open-cwork-office-skills -l`: 8 skills.
 
 ## Source Fields
 
@@ -16,6 +16,7 @@
 | Skill | Description | Default Prompt |
 |---|---|---|
 | [`soia-cwork-feishu-cli`](./soia-cwork-feishu-cli/) | 用官方 lark-cli 只读调研飞书 Wiki/Drive，并可把知识库同步为本地 Markdown。 | 用 soia-cwork-feishu-cli 先区分飞书知识库和云盘，再分别核对应用身份 Bot 与用户 OAuth 的最小只读权限，最后只读调研，不要修改远端内容。 |
+| [`soia-cwork-imap-mail`](./soia-cwork-imap-mail/) | 通过标准 IMAP4-SSL 严格只读检索企业邮箱与个人邮箱历史邮件，支持中文目录解码与关键词过滤。 | 用 soia-cwork-imap-mail 以严格只读模式连接指定 IMAP 邮箱，先确认凭据来源（环境变量或 Keychain），再按发件人、日期或关键词检索历史邮件，不修改任何远端邮件状态。 |
 | [`soia-cwork-processon-diagrams`](./soia-cwork-processon-diagrams/) | 可断点、可审计地递归盘点 ProcessOn，并安全导出图表。 | Use $soia-cwork-processon-diagrams in three explicit stages: (1) inventory.init for a recursive, resumable and audited baseline, or inventory.incremental only after a new complete snapshot is diffed against a previous complete checkpoint; (2) use the host-agnostic processon_browser_runner.py with its dedicated profile—never the customer's main Chrome or a host-only browser/computer-use loop—then build and verify the archive plan, initialize download-progress.json, use next/record/mark/audit for every confirmed artifact, serialize asynchronous exports, and require balanced popup open/close plus context-close receipts; flowcharts default to VSDX and mind maps to XMind, while Markdown-only mind-map export is evidence rather than completion; (3) ask before parsing, converting or upgrading; VSDX conversion or editing is out of scope and left to the user's own draw.io tooling. Keep each stage's evidence and completion state separate; a snapshot diff is not a ProcessOn API/event delta. |
 
 ## Media

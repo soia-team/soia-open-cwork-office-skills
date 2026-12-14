@@ -1,0 +1,4 @@
+interface:
+  display_name: "IMAP 邮件只读检索"
+  short_description: "通过标准 IMAP4-SSL 严格只读检索企业邮箱与个人邮箱历史邮件，支持中文目录解码与关键词过滤。"
+  default_prompt: "用 soia-cwork-imap-mail 以严格只读模式连接指定 IMAP 邮箱，先确认凭据来源（环境变量或 Keychain），再按发件人、日期或关键词检索历史邮件，不修改任何远端邮件状态。"
